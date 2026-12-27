@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIREE</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--ink:#132833;--muted:#4d6470;--line:#c9d6dd;--a:#0b6e8a;--b:#8a4f9e;--c:#2f7d5b;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1f28;--ink:#e6eef2;--muted:#9fb4bf;--line:#2b434f;--a:#55bcd6;--b:#c99ada;--c:#6fc59d;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main,header,footer{max-width:56rem;margin:auto;padding:0 1.25rem}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,8vw,4.5rem);margin:3rem 0 .5rem}
+h2{font-size:1.8rem;margin:0 0 1.25rem}
+.intro{display:flex;align-items:center;gap:1.5rem;margin:3rem 0 1rem}
+.intro h1{margin:0;font-size:clamp(1.8rem,7vw,4.5rem);min-width:0;overflow-wrap:anywhere}
+.intro img{width:clamp(5rem,22vw,8.75rem);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;flex:none}
+h3{margin:0;font-size:1.1rem}
+a{color:var(--a)}
+a:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-top:1rem}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+p{max-width:40rem}
+.muted{color:var(--muted);margin:.2rem 0 .75rem}
+.track{display:grid;grid-template-columns:19fr 30fr 17fr;gap:4px;margin:2.5rem 0 3rem}
+.track a{border-top:10px solid var(--c);padding-top:.5rem;text-decoration:none;color:var(--ink);font-size:.85rem;line-height:1.35}
+.track a:nth-child(2){border-color:var(--b)}
+.track a:nth-child(3){border-color:var(--a)}
+article{margin-bottom:2.25rem}
+ul{padding-left:1.1rem;max-width:44rem}
+dl{display:grid;grid-template-columns:12rem 1fr;gap:.75rem 1.5rem;margin:0}
+dt{font-weight:600}
+dd{margin:0}
+@media (max-width:35rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:1rem}}
+</style>
+</head>
+<body>
+<header>
+<nav><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<div class="intro"><img src="C:\Users\srila\portfolio\MyPortfolio\images\siree.jpg" alt="Photo of YOUR_NAME" width="140" height="140"><h1>SIREESHALATHA BANGARU</h1></div>
+<p><strong>DevOps Engineer</strong><br>I have five plus years of experience in software delivery, cloud architecture and e-commerce. I currently lead technical support for GEMS, a GIS-based platform.</p>
+<div class="track">
+<a href="#soccer">SoccerTutor.com<br>2021 to 2022</a>
+<a href="#osp">OSP Healthcare<br>2023 to 2025</a>
+<a href="#inova">Inovaantage<br>2025 to now</a>
+</div>
+</header>
+<main>
+<section id="work">
+<h2>Experience</h2>
+<article id="inova">
+<h3>DevOps Engineer, Inovaantage</h3>
+<p class="muted">Reading, UK. August 2025 to present</p>
+<ul>
+<li>Designed and maintained CI/CD pipelines using Azure DevOps to automate build, testing and deployment processes for telecom applications and infrastructure.</li>
+<li>Containerised telecom applications and microservices using Docker, ensuring consistent deployment across development, testing and production environments.</li>
+<li>Deployed and managed containerised applications on Kubernetes, handling application scaling, service availability, configuration and workload management.</li>
+<li>Collaborated with telecom, network and development teams to improve deployment automation, troubleshoot production issues, optimise system reliability and support high-availability telecom services.</li>
+</ul>
+</article>
+<article id="osp">
+<h3>DevOps Engineer, OSP Healthcare</h3>
+<p class="muted">Chepstow. January 2023 to June 2025</p>
+<ul>
+<li>Designed and deployed a Patient Portal on AWS with EC2, S3, RDS, load balancing, Auto Scaling and CloudFront.</li>
+<li>Developed automation for 100+ pipelines, Kubernetes clusters and cloud infrastructure.</li>
+<li>Used Terraform and Jenkins for consistent builds and deployments across environments.</li>
+<li>Kept EKS clusters highly available, monitored them with Prometheus and resolved networking issues.</li>
+<li>Reduced AWS costs with auto-scaling and spot instances.</li>
+</ul>
+</article>
+<article id="soccer">
+<h3>DevOps Engineer, SoccerTutor.com</h3>
+<p class="muted">London. June 2021 to December 2022</p>
+<ul>
+<li>Built a cloud-ready e-commerce platform on AWS using microservices.</li>
+<li>Reduced deployment times by 50% by streamlining Jenkins pipelines.</li>
+<li>Containerised services with Docker and orchestrated them with Kubernetes.</li>
+<li>Used AWS Lambda to save costs, and Ansible and shell scripts to automate server work.</li>
+</ul>
+</article>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Cloud</dt><dd>AWS (EC2, S3, RDS, ELB, Auto Scaling, CloudFront, EKS, Lambda), Azure</dd>
+<dt>CI/CD</dt><dd>Jenkins, Azure DevOps, GitLab, GitHub Actions</dd>
+<dt>Containers</dt><dd>Docker, Docker Compose, Kubernetes, Helm, Argo CD</dd>
+<dt>Automation</dt><dd>Terraform, Ansible, Linux</dd>
+<dt>Monitoring</dt><dd>Prometheus, Grafana</dd>
+<dt>Support and delivery</dt><dd>Incident and escalation management, GIS application support, Agile, Scrum</dd>
+</dl>
+</section>
+<section id="education">
+<h2>Education and certifications</h2>
+<p><strong>Master of Business Administration</strong><br>University of Central Lancashire, Preston</p>
+<p><strong>Master of Computer Applications</strong><br>Geethanjali Institute of Technology and Science, Hyderabad</p>
+<ul>
+<li>AWS Certified Cloud Practitioner, Amazon Web Services</li>
+<li>Agile Project Management and Scrum, OpenClassrooms</li>
+</ul>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p><a href="mailto:YOUR_EMAIL">Email me</a><br>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a><br>
+<a href="https://github.com/YOUR_GITHUB">GitHub</a></p>
+</section>
+</main>
+</body>
+</html>
